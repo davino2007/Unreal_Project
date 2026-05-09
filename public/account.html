@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Account | Graduation App</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <h1>Account Page</h1>
+      <p>Atur profil akun kamu.</p>
+      <nav class="top-nav">
+        <a href="/beranda.html">Beranda</a>
+        <a href="/account.html">Account</a>
+        <a href="/gallery.html">Foto Upload</a>
+        <button id="logoutBtn" type="button">Logout</button>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section class="card">
+        <h2>Data Akun</h2>
+        <form id="accountForm">
+          <label for="username">Username</label>
+          <input id="username" type="text" disabled />
+
+          <label for="fullName">Nama Lengkap</label>
+          <input id="fullName" name="fullName" type="text" required />
+
+          <label for="studentName">Nama Tampil Siswa</label>
+          <input id="studentName" name="studentName" type="text" required />
+
+          <button type="submit">Simpan Perubahan</button>
+          <p id="accountMessage" class="message"></p>
+        </form>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+    <script src="./account.js"></script>
+  </body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Beranda | Graduation App</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <h1>Beranda</h1>
+      <p id="welcomeText">Selamat datang!</p>
+      <nav class="top-nav">
+        <a href="/beranda.html">Beranda</a>
+        <a href="/account.html">Account</a>
+        <a href="/gallery.html">Foto Upload</a>
+        <button id="logoutBtn" type="button">Logout</button>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section class="card">
+        <h2>Upload Foto Satu per Satu</h2>
+        <form id="favoritesForm">
+          <label for="studentName">Nama Siswa</label>
+          <input id="studentName" name="studentName" type="text" required />
+          <div class="item-box">
+            <label for="title">Judul/Topik Favorit</label>
+            <input id="title" name="title" type="text" required />
+            <label for="note">Catatan Kecil</label>
+            <textarea id="note" name="note" placeholder="Cerita singkat tentang foto ini"></textarea>
+            <label for="spotify">Spotify URL (track)</label>
+            <input id="spotify" name="spotify" type="url" placeholder="https://open.spotify.com/track/..." />
+            <label for="visibility">Visibilitas</label>
+            <select id="visibility" name="visibility" required>
+              <option value="public">Public</option>
+              <option value="private">Private</option>
+            </select>
+            <p class="meta">Batas per akun: max 5 public dan max 5 private.</p>
+            <label for="photo">Foto</label>
+            <input id="photo" name="photo" type="file" accept="image/*" required />
+          </div>
+          <button type="submit">Upload Foto</button>
+          <p id="formMessage" class="message"></p>
+        </form>
+      </section>
+
+      <section class="card">
+        <div class="row-between">
+          <h2>Profil Publik Teman</h2>
+          <button id="refreshBtn" type="button">Refresh</button>
+        </div>
+        <div id="profilesContainer" class="profiles"></div>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+    <script src="./beranda.js"></script>
+  </body>
+</html>

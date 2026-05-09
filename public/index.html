@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Landing Login | Graduation App</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <h1>Graduation Memories</h1>
+      <p>Login dulu buat masuk ke beranda, account, dan galeri upload.</p>
+    </header>
+
+    <main class="container two-col">
+      <section class="card">
+        <h2>Login</h2>
+        <form id="loginForm">
+          <label for="loginUsername">Username</label>
+          <input id="loginUsername" name="username" type="text" required />
+
+          <label for="loginPassword">Password</label>
+          <input id="loginPassword" name="password" type="password" required />
+
+          <button type="submit">Masuk</button>
+          <p id="loginMessage" class="message"></p>
+        </form>
+      </section>
+
+      <section class="card">
+        <h2>Daftar Akun</h2>
+        <form id="registerForm">
+          <label for="registerFullName">Nama Lengkap</label>
+          <input id="registerFullName" name="fullName" type="text" required />
+
+          <label for="registerStudentName">Nama Tampil Siswa</label>
+          <input id="registerStudentName" name="studentName" type="text" placeholder="Contoh: Budi XI IPA 2" />
+
+          <label for="registerUsername">Username</label>
+          <input id="registerUsername" name="username" type="text" required />
+
+          <label for="registerPassword">Password</label>
+          <input id="registerPassword" name="password" type="password" required />
+
+          <button type="submit">Daftar</button>
+          <p id="registerMessage" class="message"></p>
+        </form>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+    <script src="./landing.js"></script>
+  </body>
+</html>

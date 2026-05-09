@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Foto Upload | Graduation App</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <h1>Foto yang Sudah Kamu Upload</h1>
+      <p>Lihat history upload dari akun kamu.</p>
+      <nav class="top-nav">
+        <a href="/beranda.html">Beranda</a>
+        <a href="/account.html">Account</a>
+        <a href="/gallery.html">Foto Upload</a>
+        <button id="logoutBtn" type="button">Logout</button>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section class="card">
+        <div class="row-between">
+          <h2>History Upload</h2>
+          <button id="reloadBtn" type="button">Reload</button>
+        </div>
+        <div id="myUploads" class="profiles"></div>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+    <script src="./gallery.js"></script>
+  </body>
+</html>
